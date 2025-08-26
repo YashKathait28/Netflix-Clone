@@ -1,0 +1,140 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.root{
+    background: radial-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.9)),url("/Image/background_image.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative; 
+    height: 100vh;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 2vw;
+    height: 10vh; 
+    padding-right: 4vw;
+    padding-top: 1vh;
+}
+
+.logo{
+    width:15%;
+    padding: 15px;
+    margin-top: 15px;
+    color: #e50914;
+    margin-left: 100px;
+}
+
+#dropdown{
+        margin-top: 15px;
+        min-width: auto;
+        width: auto;
+        margin-left: 60%;
+        padding-left: 0.5rem; 
+        padding-right: 0.5rem;
+        padding-top: 0.3rem;
+        padding-bottom: 0.3rem;
+        border-radius: 3px;
+        background-color: black;
+        color: white;
+        margin-right: 10px;
+}
+
+.btnsignin{
+    margin-top: 15px;
+    background-color: #e50914;
+    color: white;
+    padding-bottom: 6px;
+    padding-top: 6px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.btnsignin:hover{
+    background-color: #ce050f;   
+}
+
+.container{
+    align-items: center;
+    margin-top: 10%;
+}
+
+.mainheading{
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    display:flex;
+    justify-content: center;
+    font-size: 3.5rem;
+    font-weight: 800;
+    /* align-items: center; */
+}
+
+.subheading{
+    font-family: "Roboto", serif;
+    display: flex;
+    justify-content: center;
+    font-size: 1.3rem;
+    margin-top: 15px;
+    /* align-items: center; */
+}
+
+.subpara{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    font-size: 1rem;
+    margin-top: 40px; 
+}
+
+.container .text{
+    color: white;
+}
+
+.mail{
+    width: 50%;
+    height: fit-content;
+    align-items: center;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    text-align: center;
+    margin-left: 400px;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+.mail input{
+    outline: none;
+    border: none;
+    padding: 20px 150px;
+    padding-left: 5px;
+    size: 3em;
+    margin: 1px 4px;
+    font-size: 1em;
+    border-radius: 3px;
+}
+
+.mail a{
+    height: fit-content;
+    background-color: #e50914;
+    color: #fff;
+    padding: 13px 45px;
+    margin-right: 90px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+    border-radius: 3px;
+}
+
+.mail a:hover{
+    background-color: #ce050f;
+}
+
+
